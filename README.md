@@ -23,6 +23,7 @@ HelpHub is a web-based medical crowdfunding platform that connects hospitals and
 - **Backend:** Python, Django Framework
 - **Database:** MySQL Server
 
+                         
 ## Screenshots
 **Home Page**                
 
